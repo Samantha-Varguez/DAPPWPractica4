@@ -1,0 +1,5 @@
+model/Contact.class
+dao/ContactDAOImpl.class
+utils/ConnectionDB.class
+factory/DAOFactory.class
+dao/ContactDAO.class
